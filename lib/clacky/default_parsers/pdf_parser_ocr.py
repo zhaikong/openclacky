@@ -35,6 +35,11 @@ Install:
 
 # VERSION: 1
 
+import lib.net
+import lib.clients
+import lib.http_session
+import lib.transport
+import lib.session
 import os
 import sys
 
